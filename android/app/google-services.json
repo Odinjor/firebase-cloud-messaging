@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "475422112521",
+    "project_id": "fir-cloud-messaging-1025a",
+    "storage_bucket": "fir-cloud-messaging-1025a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:475422112521:android:a685486cc3b7f86fc4f1d8",
+        "android_client_info": {
+          "package_name": "com.example.firebase_cloud_messaging"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYyV3zoMZYDEyDmJkJ_E_fvHqeKKYgfG8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
